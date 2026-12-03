@@ -37,7 +37,7 @@
 <ul><li><strong>Internet</strong>: to reach your n8n, Hostinger and the sites you add.</li><li><strong>Notifications</strong>: to alert you about problems. You can refuse or turn this off.</li><li><strong>Run at startup</strong>: so background checks continue after the phone restarts.</li></ul>
 
 <h2>Security</h2>
-<p>Secrets are encrypted on the device. The app connects over HTTPS only; Android blocks plain http:// connections so your API key is never sent unencrypted. App data is excluded from Android cloud backup and device-to-device transfer. Use an API key with only the permissions the app needs (shown on the connect screen).</p>
+<p>Secrets are encrypted on the device. The app requires HTTPS for servers on the public internet, so your API key is never sent unencrypted over it. Plain http:// is allowed only for addresses on your own local network or VPN, after a warning. App data is excluded from Android cloud backup and device-to-device transfer. Use an API key with only the permissions the app needs (shown on the connect screen).</p>
 
 <h2>Children</h2><p>The app is a tool for people who run their own servers. It is not directed at children.</p>
 
